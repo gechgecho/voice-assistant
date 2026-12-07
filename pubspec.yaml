@@ -1,0 +1,33 @@
+name: voice_vision_assistant
+description: "AI-Powered Voice-Guided Assistance for Visually Impaired People - Final Year Project"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Voice pipeline (Offline Speech-to-Text & Text-to-Speech)
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.2
+
+  # Android Runtime Permissions
+  permission_handler: ^11.3.1
+
+  # Camera integration (Ready for frame capture to feed Vision skills)
+  camera: ^0.11.0+2
+
+  # UI / Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
